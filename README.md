@@ -1,7 +1,6 @@
 # Painel de Sustentação de Chamados (projeto simulado)
 
-Projeto de portfólio criado para praticar habilidades comuns em vagas de
-**Analista/Consultor(a) Júnior de Dados** voltadas a sustentação,
+Projeto de portfólio criado para praticar habilidades voltadas a sustentação,
 implantação e evolução de sistemas (ERPs, sistemas de gestão, produtos
 internos de empresas em geral).
 
@@ -13,14 +12,13 @@ internos de empresas em geral).
 
 ## O que esse projeto demonstra
 
-Vagas desse perfil costumam pedir experiência com SQL, investigação de
-inconsistências de dados, regras de negócio, dashboards e documentação
+Experiência com SQL, investigação de inconsistências de dados, regras de negócio, dashboards e documentação
 técnica. Para exercitar isso, simulei um cenário de **sustentação de um
 sistema de gestão (ERP)**, com uma base de chamados/tickets cheia de
 problemas reais de qualidade de dados — de propósito — para poder
 investigá-los, documentá-los e corrigi-los.
 
-| Habilidade comum nesse tipo de vaga | Onde está neste projeto |
+| Habilidades | |
 |---|---|
 | Consultas SQL para extração, tratamento e validação de dados | `sql/01_investigacao_inconsistencias.sql`, `sql/02_tratamento_dados.sql` |
 | Investigação de inconsistências de dados e regras de negócio | `docs/regras_de_negocio.md` + queries de investigação |
