@@ -1,4 +1,4 @@
-# Painel de Sustentação de Chamados (projeto simulado)
+# Painel de qualidade de dados
 
 Projeto de portfólio criado para praticar habilidades voltadas a sustentação,
 implantação e evolução de sistemas (ERPs, sistemas de gestão, produtos
@@ -12,11 +12,8 @@ internos de empresas em geral).
 
 ## O que esse projeto demonstra
 
-Experiência com SQL, investigação de inconsistências de dados, regras de negócio, dashboards e documentação
-técnica. Para exercitar isso, simulei um cenário de **sustentação de um
-sistema de gestão (ERP)**, com uma base de chamados/tickets cheia de
-problemas reais de qualidade de dados — de propósito — para poder
-investigá-los, documentá-los e corrigi-los.
+Este projeto foi criado para praticar consultas SQL, investigação de inconsistências de dados, documentação de regras de negócio e construção de indicadores operacionais. Para exercitar isso, simulei um cenário de **sustentação de um
+sistema de gestão (ERP)**, com uma base de chamados/tickets contendo inconsistências intencionalmente inseridas para permitir a investigação e correção dos problemas
 
 | Habilidades | |
 |---|---|
@@ -25,7 +22,7 @@ investigá-los, documentá-los e corrigi-los.
 | Criação e manutenção de relatórios e dashboards | `dashboard/index.html` |
 | Documentação de atividades, soluções e regras de negócio | pasta `docs/` |
 | Conhecimento básico em modelagem de dados / banco relacional | `data/gerar_dados.py` (schema com 3 tabelas relacionadas) |
-| Noções de front-end (HTML/CSS) | `dashboard/index.html` |
+| Dashboard web utilizando HTML, CSS e JavaScript. |
 
 ## Estrutura do projeto
 
@@ -114,8 +111,8 @@ Depois de gerar e tratar a base, o dashboard mostra, por exemplo:
 - Carga de chamados ativos por responsável (incluindo quantos estão sem
   responsável atribuído — um indicador de atenção operacional)
 
-Os números exatos variam a cada execução de `gerar_dados.py` (a geração
-usa uma seed fixa para reprodutibilidade, mas pode ser alterada no script).
+Os números podem variar caso a seed utilizada em `gerar_dados.py`
+seja alterada para gerar novos cenários de teste.
 
 ## Próximos passos possíveis
 
