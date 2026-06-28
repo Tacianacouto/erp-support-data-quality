@@ -1,0 +1,222 @@
+{
+  "por_status": [
+    {
+      "status": "Resolvido",
+      "qtd": 107
+    },
+    {
+      "status": "Cancelado",
+      "qtd": 103
+    },
+    {
+      "status": "Em Andamento",
+      "qtd": 99
+    },
+    {
+      "status": "Aberto",
+      "qtd": 97
+    }
+  ],
+  "por_tipo": [
+    {
+      "tipo": "Duvida",
+      "qtd": 107
+    },
+    {
+      "tipo": "Melhoria",
+      "qtd": 102
+    },
+    {
+      "tipo": "Solicitacao",
+      "qtd": 99
+    },
+    {
+      "tipo": "Incidente",
+      "qtd": 98
+    }
+  ],
+  "tempo_resolucao_por_prioridade": [
+    {
+      "prioridade": "Critica",
+      "tempo_medio_horas": 104.4,
+      "qtd_chamados": 60
+    },
+    {
+      "prioridade": "Baixa",
+      "tempo_medio_horas": 102.1,
+      "qtd_chamados": 54
+    },
+    {
+      "prioridade": "Media",
+      "tempo_medio_horas": 101.1,
+      "qtd_chamados": 47
+    },
+    {
+      "prioridade": "Alta",
+      "tempo_medio_horas": 87.3,
+      "qtd_chamados": 49
+    }
+  ],
+  "sla_por_prioridade": [
+    {
+      "prioridade": "Critica",
+      "total_fechados": 60,
+      "qtd_fora_sla": 58,
+      "pct_fora_sla": 96.7
+    },
+    {
+      "prioridade": "Alta",
+      "total_fechados": 49,
+      "qtd_fora_sla": 41,
+      "pct_fora_sla": 83.7
+    },
+    {
+      "prioridade": "Media",
+      "total_fechados": 47,
+      "qtd_fora_sla": 35,
+      "pct_fora_sla": 74.5
+    },
+    {
+      "prioridade": "Baixa",
+      "total_fechados": 54,
+      "qtd_fora_sla": 34,
+      "pct_fora_sla": 63.0
+    }
+  ],
+  "top_clientes": [
+    {
+      "nome_cliente": "Comercial Aurora Ltda",
+      "qtd_chamados": 64
+    },
+    {
+      "nome_cliente": "Industria Bertoni S.A.",
+      "qtd_chamados": 40
+    },
+    {
+      "nome_cliente": "Hospital Sao Lucas",
+      "qtd_chamados": 37
+    },
+    {
+      "nome_cliente": "Clinica Vitamax",
+      "qtd_chamados": 35
+    },
+    {
+      "nome_cliente": "Educare Sistemas",
+      "qtd_chamados": 31
+    }
+  ],
+  "por_modulo": [
+    {
+      "modulo": "Fiscal",
+      "qtd_chamados": 90
+    },
+    {
+      "modulo": "RH",
+      "qtd_chamados": 87
+    },
+    {
+      "modulo": "Vendas",
+      "qtd_chamados": 79
+    },
+    {
+      "modulo": "Financeiro",
+      "qtd_chamados": 75
+    },
+    {
+      "modulo": "Estoque",
+      "qtd_chamados": 75
+    }
+  ],
+  "evolucao_mensal": [
+    {
+      "mes": "2024-01",
+      "qtd_chamados": 28
+    },
+    {
+      "mes": "2024-02",
+      "qtd_chamados": 33
+    },
+    {
+      "mes": "2024-03",
+      "qtd_chamados": 27
+    },
+    {
+      "mes": "2024-04",
+      "qtd_chamados": 25
+    },
+    {
+      "mes": "2024-05",
+      "qtd_chamados": 21
+    },
+    {
+      "mes": "2024-06",
+      "qtd_chamados": 17
+    },
+    {
+      "mes": "2024-07",
+      "qtd_chamados": 25
+    },
+    {
+      "mes": "2024-08",
+      "qtd_chamados": 28
+    },
+    {
+      "mes": "2024-09",
+      "qtd_chamados": 18
+    },
+    {
+      "mes": "2024-10",
+      "qtd_chamados": 23
+    },
+    {
+      "mes": "2024-11",
+      "qtd_chamados": 17
+    },
+    {
+      "mes": "2024-12",
+      "qtd_chamados": 25
+    },
+    {
+      "mes": "2025-01",
+      "qtd_chamados": 29
+    },
+    {
+      "mes": "2025-02",
+      "qtd_chamados": 26
+    },
+    {
+      "mes": "2025-03",
+      "qtd_chamados": 27
+    },
+    {
+      "mes": "2025-04",
+      "qtd_chamados": 18
+    },
+    {
+      "mes": "2025-05",
+      "qtd_chamados": 19
+    }
+  ],
+  "responsaveis_ativos": [
+    {
+      "responsavel": "Sem responsavel",
+      "qtd_chamados_ativos": 46
+    },
+    {
+      "responsavel": "Carla Dias",
+      "qtd_chamados_ativos": 41
+    },
+    {
+      "responsavel": "Bruno Lima",
+      "qtd_chamados_ativos": 40
+    },
+    {
+      "responsavel": "Ana Souza",
+      "qtd_chamados_ativos": 40
+    },
+    {
+      "responsavel": "Diego Rocha",
+      "qtd_chamados_ativos": 29
+    }
+  ]
+}

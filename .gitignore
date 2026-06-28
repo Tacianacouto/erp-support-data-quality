@@ -1,0 +1,9 @@
+# Banco de dados gerado (pode ser recriado com gerar_dados.py)
+data/sustentacao.db
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
